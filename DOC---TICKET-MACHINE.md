@@ -11,7 +11,7 @@ coletou durante toda sua operação.
 
 ## *1.2. Diagramas de caso de uso*
 
-![Diagrama_Casos_Uso](<img/casos.png)
+![Diagrama_Casos_Uso](/<img/casos.png)
 
 ## *1.3. Especificação dos casos de uso*
 
