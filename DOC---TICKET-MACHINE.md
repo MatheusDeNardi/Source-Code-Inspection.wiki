@@ -105,7 +105,7 @@ coletou durante toda sua operação.
 | **Sumário**            | Um único bilhete de transporte é impresso.                        |
 | **Complexidade**       | Fácil                                                             |
 | **Regras de Negócio**  | N/D                                                               |
-| **Pré-Condições**      | Cliente ter inserido dinheiro na máquina                                                               |
+| **Pré-Condições**      | Cliente ter inserido dinheiro na máquina.                                                              |
 | **Pós-Condição**       | Um bilhete é impresso e seu valor é debitado do saldo disponível. |
 | **Pontos de Inclusão** | N/D                                                               |
 | **Pontos de Extensão** | N/D                                                               |
