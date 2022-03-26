@@ -205,29 +205,29 @@ coletou durante toda sua operação.
 
 ## 1.4.1 Tela principal
 
-![Diagrama_Casos_Uso](./img/Tela_Principal.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/e96ef271886bf45e767d1d9b6a85ca754cc54f48/%3Cimg/principal.png)
 
 # 2 Projeto Orientado a Objetos
 
 ## *2.1 Diagrama de Classes Principal*
 
-![Diagrama_Casos_Uso](./img/Diagrama_Classes_Principal.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/c19008ae070eebb36397031f23a5bb605a129a47/%3Cimg/diagrama_PRINCI.png)
 
 ## *2.2 Diagrama de Classes de interação*
 
-![Diagrama_Casos_Uso](./img/Diagrama_Classes_Interacao.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/74987c31ca5eda8d6213e84659d6271a751913a3/%3Cimg/diagrama_INTE.png)
 
 ## *2.3 Diagrama de Sequência - Inserir dinheiro*
 
-![Diagrama_Casos_Uso](./img/Diagrama_Sequencia_InserirDin.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/c3f1c03586dbc4aa28281081905bd1e0b26e3b44/%3Cimg/diagrama_inserir_din.png)
 
 ## *2.4 Diagrama de Seqüência – Solicitar bilhete*
 
-![Diagrama_Casos_Uso](./img/Diagrama_Sequencia_SolicitarBil.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/c3f1c03586dbc4aa28281081905bd1e0b26e3b44/%3Cimg/diagrama_solicitar.png)
 
 ## *2.5 Diagrama de Seqüência – Solicitar troco*
 
-![Diagrama_Casos_Uso](./img/Diagrama_Sequencia_SolicitarTroc.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/2c80dd2c9f1e425f73a8f8f9686a45803fbe67a1/%3Cimg/diagrama_troco.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
