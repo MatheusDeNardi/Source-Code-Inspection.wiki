@@ -205,7 +205,7 @@ coletou durante toda sua operação.
 
 ## 1.4.1 Tela principal
 
-![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/e96ef271886bf45e767d1d9b6a85ca754cc54f48/%3Cimg/principal.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/3cd03df2f3bb9382304ecbf9c27a3ad0c61a3b84/%3Cimg/nova_princi.png)
 
 # 2 Projeto Orientado a Objetos
 
