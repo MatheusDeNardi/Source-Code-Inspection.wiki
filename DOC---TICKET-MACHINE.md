@@ -11,7 +11,7 @@ coletou durante toda sua operação.
 
 ## *1.2. Diagramas de caso de uso*
 
-![Diagrama_Casos_Uso](/<img/casos.png)
+![Diagrama_Casos_Uso](https://github.com/MatheusDeNardi/Source-Code-Inspection/blob/69bc44e6def8ab84cb46b09126d2758f10fd7099/%3Cimg/casos.png)
 
 ## *1.3. Especificação dos casos de uso*
 
